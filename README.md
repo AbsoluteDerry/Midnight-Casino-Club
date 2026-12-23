@@ -1,8 +1,8 @@
-# Midnight Casino ♠
+# Midnight Casino Club ♠
 
-Midnight Casino, arkadaşlarınla özel bir masa kurabileceğin veya tek başına botlarla oynayabileceğin dört dilli bir tarayıcı oyunu. Tüm masalarda sanal jeton kullanılır. Gerçek para yatırma, çekme veya nakit ödül yoktur.
+Midnight Casino Club, arkadaşlarınla özel bir masa kurabileceğin veya tek başına botlarla oynayabileceğin dört dilli bir tarayıcı oyunu. Tüm masalarda sanal jeton kullanılır. Gerçek para yatırma, çekme veya nakit ödül yoktur.
 
-![Midnight Casino lobi görseli](hero.webp)
+![Midnight Casino Club lobi görseli](hero.webp)
 
 ## İlk masan
 
@@ -33,6 +33,6 @@ Arayüz Türkçe, İngilizce, Lehçe ve Ukraynaca kullanılabilir.
 
 ## Yayın
 
-Midnight Casino şu anda yayın hazırlığında. Herkesin oynayabileceği bağlantı burada paylaşılacak.
+Midnight Casino Club yayında. [Oyunu aç](https://midnightcasino.club/).
 
 Geliştirici: [AbsoluteDerry](https://github.com/AbsoluteDerry).
